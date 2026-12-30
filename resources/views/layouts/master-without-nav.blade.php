@@ -3,12 +3,11 @@
 
 <head>
     <meta charset="utf-8"/>
-    <title>@yield('title') | Markaz LMS</title>
+    <title>@hasSection('title')@yield('title') | @endif{{ config('app.name') }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta content="Markaz LMS" name="description"/>
     <meta content="Markaz LMS" name="author"/>
-    <!-- App favicon -->
-    <link rel="shortcut icon" href="{{ asset('images/markaz-lms.svg') }}">
+    @include('layouts.icons')
     @include('layouts.head-css')
     @yield('css')
 </head>

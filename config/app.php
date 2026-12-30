@@ -1,5 +1,7 @@
 <?php
 
+$appName = trim((string) env('APP_NAME'));
+
 return [
 
     /*
@@ -13,7 +15,9 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Laravel'),
+    'name' => in_array(strtolower($appName), ['', 'laravel', 'laravel starter kit', 'localhost', 'local', 'vite'], true)
+        ? 'Markaz LMS'
+        : $appName,
 
     /*
     |--------------------------------------------------------------------------
