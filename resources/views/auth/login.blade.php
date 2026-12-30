@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>@lang('translation.signin') - {{ config('app.name', 'Markaz LMS') }}</title>
+    @include('layouts.icons')
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {

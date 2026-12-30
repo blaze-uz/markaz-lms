@@ -5,7 +5,7 @@
         <!-- Dark Logo-->
         <a href="index" class="logo logo-dark">
             <span class="logo-sm">
-                <img src="{{ asset('images/markaz-lms.svg') }}" alt="" height="22">
+                <img src="{{ asset('favicon.svg') }}" alt="" height="22">
             </span>
             <span class="logo-lg">
                 <img src="{{ asset('images/markaz-lms.svg') }}" alt="" height="17">
@@ -14,7 +14,7 @@
         <!-- Light Logo-->
         <a href="index" class="logo logo-light">
             <span class="logo-sm">
-                <img src="{{ asset('images/markaz-lms.svg') }}" alt="" height="22">
+                <img src="{{ asset('favicon.svg') }}" alt="" height="22">
             </span>
             <span class="logo-lg">
                 <img src="{{ asset('images/markaz-lms.svg') }}" alt="" height="17">

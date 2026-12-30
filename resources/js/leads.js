@@ -2,6 +2,7 @@
 
 import { createApp, h } from 'vue';
 import { createInertiaApp } from '@inertiajs/vue3';
+import { pageTitle } from './pageTitle';
 import { ZiggyVue } from '../../vendor/tightenco/ziggy/dist';
 import { i18nVue } from 'laravel-vue-i18n';
 import axios from 'axios';
@@ -17,6 +18,7 @@ if (token) {
 }
 
 createInertiaApp({
+  title: pageTitle,
   // Important: Look specifically in the Inertia directory
   resolve: name => {
     const pages = import.meta.glob('./Inertia/**/*.vue', { eager: true });

@@ -1,6 +1,6 @@
 @extends('layouts.master')
 @section('title')
-@yield('inertia-title', config('app.name'))
+@yield('inertia-title')
 @endsection
 @section('css')
 <style>
